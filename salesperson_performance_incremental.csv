@@ -1,0 +1,21 @@
+salesperson_id,salesperson_name,region,state,year,month,sales_target,sales_achieved,achievement_pct,num_orders,avg_order_value,category_focus
+SP0051,Suresh Patel,West,Maharashtra,2024,,428647.73,565766.96,131.99,21,20205.96,Appliances
+SP0052,Vikas Mehta,North,Uttar Pradesh,2024,2,212606.98,283622.34,133.4,86,1447.05,Electronics
+SP0053,Suresh Reddy,North,Rajasthan,2024,2,116709.26,118512.04,101.54,74,2116.29,Footwear
+SP0054,Suresh Joshi,Central,Rajasthan,2024,11,319865.84,243605.79,76.16,134,1458.72,Footwear
+SP0055,Pooja Singh,West,Rajasthan,2024,6,483463.57,315109.74,65.18,151,1800.63,Beauty
+SP0056,Amit Rao,North,Maharashtra,2024,4,205293.86,266410.3,129.77,148,5550.21,Furniture
+SP0057,Pooja Gupta,South,Punjab,2024,3,285880.46,274265.36,95.94,47,2062.15,Electronics
+SP0058,Meena Nair,East,Telangana,2024,2,205742.85,146204.33,71.06,80,1898.76,Footwear
+SP0059,Ravi Singh,South,Rajasthan,2024,10,361334.62,,125.19,122,15598.72,Beauty
+SP0060,Amit Reddy,East,Telangana,2024,6,340808.11,420986.48,123.53,42,8254.64,
+SP0061,Pooja Reddy,Central,Gujarat,2024,1,166536.55,221527.28,133.02,115,1393.25,Grocery
+SP0062,Suresh Gupta,South,Tamil Nadu,2024,3,389674.72,315014.66,80.84,34,1886.32,Appliances
+SP0063,,West,Rajasthan,2024,8,363757.04,477171.49,131.18,99,2397.85,Footwear
+SP0064,Amit Gupta,Central,,2024,,406343.56,535998.37,131.91,62,5955.54,Clothing
+SP0065,Pooja Gupta,West,West Bengal,2024,5,441990.77,389484.65,88.12,157,2049.92,Grocery
+SP0066,Priya Nair,East,Punjab,2024,8,413243.7,,135.43,47,3433.52,Clothing
+SP0067,Anjali Patel,Central,Punjab,2024,10,115102.14,,84.59,142,5409.12,Appliances
+SP0068,Sneha Mehta,North,West Bengal,2024,3,369609.75,304471.94,82.38,33,1561.39,Footwear
+SP0069,,South,Karnataka,2024,10,485222.86,441204.95,90.93,147,2810.22,Toys
+SP0070,Pooja Joshi,Central,Telangana,2024,4,402989.31,550126.69,136.51,90,5501.27,Electronics

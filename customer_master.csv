@@ -1,0 +1,51 @@
+customer_id,customer_name,age,gender,state,city,customer_tier,registration_date,email,phone
+CUST1001,Rahul Mehta,53,Female,Uttar Pradesh,Agra,Gold,2023-03-29,rahul.mehta20@example.com,9340781088
+CUST1002,Anjali Rao,41,Other,Karnataka,,,2021-07-13,anjali.rao40@example.com,
+CUST1003,Amit Mehta,,Other,West Bengal,Kolkata,Silver,2024-01-17,amit.mehta73@example.com,9156488296
+CUST1004,Pooja Sharma,61,Female,Karnataka,Mysuru,Platinum,2023-10-20,pooja.sharma63@example.com,
+CUST1005,Ravi Mehta,21,Female,Maharashtra,Mumbai,Platinum,2022-02-17,ravi.mehta30@example.com,9994807263
+CUST1006,Anjali Patel,43,Other,Maharashtra,Pune,Gold,2020-02-12,anjali.patel22@example.com,9763706947
+CUST1007,Anjali Patel,45,Female,Karnataka,Bengaluru,Bronze,2020-08-21,anjali.patel25@example.com,9475138838
+CUST1008,Amit Nair,24,Other,Tamil Nadu,Coimbatore,Platinum,2024-04-05,amit.nair88@example.com,9706118438
+CUST1009,Pooja Singh,58,Female,Rajasthan,Jaipur,Platinum,2020-04-26,pooja.singh37@example.com,9196955134
+CUST1010,Suresh Verma,,Other,Punjab,Chandigarh,Silver,2022-07-11,suresh.verma44@example.com,9190547712
+CUST1011,Amit Sharma,33,Female,Telangana,Warangal,Bronze,2023-08-18,amit.sharma43@example.com,9828404274
+CUST1012,Vikas Mehta,27,Other,Rajasthan,Jaipur,Bronze,2022-02-10,vikas.mehta43@example.com,9819532005
+CUST1013,Suresh Patel,59,Male,West Bengal,Durgapur,Silver,2021-08-28,suresh.patel13@example.com,9679574436
+CUST1014,Suresh Sharma,60,Other,Rajasthan,Udaipur,Platinum,2022-01-16,suresh.sharma31@example.com,9755621841
+CUST1015,Meena Nair,52,Male,Delhi,Dwarka,Platinum,2024-05-12,meena.nair68@example.com,9274008639
+CUST1016,Pooja Reddy,34,Other,Maharashtra,Nagpur,Silver,2022-11-17,pooja.reddy56@example.com,9338411494
+CUST1017,Anjali Sharma,44,Female,Maharashtra,Pune,Gold,2020-10-08,anjali.sharma61@example.com,9249027517
+CUST1018,Meena Joshi,57,Other,Maharashtra,Mumbai,Silver,2020-04-07,meena.joshi82@example.com,9590822013
+CUST1019,Meena Mehta,52,,Maharashtra,Nagpur,Silver,2020-06-24,meena.mehta47@example.com,9664852025
+CUST1020,Suresh Rao,19,,West Bengal,Howrah,Bronze,2024-02-14,,9686277792
+CUST1021,Amit Joshi,62,,Telangana,Khammam,Bronze,2021-09-27,amit.joshi70@example.com,9139321248
+CUST1022,Sneha Gupta,40,Female,Maharashtra,Nagpur,Silver,2022-10-15,sneha.gupta67@example.com,9188703430
+CUST1023,Priya Verma,56,Female,Tamil Nadu,Madurai,Platinum,2020-03-27,priya.verma46@example.com,9567013808
+CUST1024,Rahul Patel,60,Male,West Bengal,Howrah,Bronze,2021-04-28,rahul.patel47@example.com,
+CUST1025,Amit Joshi,41,Female,Rajasthan,Jodhpur,Bronze,2022-10-19,amit.joshi72@example.com,9932111777
+CUST1026,Meena Nair,57,Male,Gujarat,Vadodara,Bronze,2021-10-16,meena.nair91@example.com,9682152066
+CUST1027,Vikas Reddy,63,Male,Tamil Nadu,Coimbatore,Gold,2023-02-03,vikas.reddy12@example.com,9527521016
+CUST1028,Meena Rao,44,Female,West Bengal,Durgapur,Silver,2020-09-21,meena.rao8@example.com,9656307931
+CUST1029,Amit Reddy,38,Male,Delhi,Dwarka,Silver,2023-06-12,amit.reddy65@example.com,9735449477
+CUST1030,Amit Reddy,60,Male,,Chandigarh,Gold,2024-04-19,amit.reddy80@example.com,9634764290
+CUST1031,Suresh Gupta,59,Female,Gujarat,Surat,Platinum,2021-11-27,suresh.gupta41@example.com,9442863363
+CUST1032,Anjali Verma,26,Female,Rajasthan,Udaipur,Platinum,2022-05-06,anjali.verma21@example.com,9720286733
+CUST1033,Sneha Reddy,,Female,Uttar Pradesh,Agra,Gold,2021-07-30,sneha.reddy84@example.com,9406819991
+CUST1034,Priya Verma,,Male,Gujarat,Vadodara,Bronze,2022-07-11,priya.verma36@example.com,9769200551
+CUST1035,Priya Reddy,24,Male,West Bengal,Howrah,,2024-01-01,priya.reddy61@example.com,9259923818
+CUST1036,Suresh Reddy,38,Female,Punjab,Ludhiana,Platinum,2021-09-05,suresh.reddy3@example.com,9823494111
+CUST1037,Ravi Mehta,37,Other,Maharashtra,Nagpur,Silver,2024-01-16,ravi.mehta49@example.com,9830924936
+CUST1038,Pooja Patel,30,Female,Maharashtra,Pune,Bronze,2022-11-28,pooja.patel42@example.com,9613646933
+CUST1039,Anjali Reddy,47,Other,Uttar Pradesh,Agra,Silver,2021-07-25,anjali.reddy29@example.com,9419561201
+CUST1040,Sneha Joshi,38,Female,Telangana,Warangal,Platinum,2024-05-02,,9866803374
+CUST1041,Meena Gupta,65,Other,Telangana,Hyderabad,Silver,2023-10-03,meena.gupta29@example.com,9156361897
+CUST1042,Anjali Joshi,24,Other,Tamil Nadu,Chennai,Silver,2021-08-11,,9925412179
+CUST1043,Pooja Nair,52,Male,Maharashtra,Mumbai,Gold,2020-01-19,pooja.nair78@example.com,9459748735
+CUST1044,Suresh Rao,49,Male,Tamil Nadu,Madurai,Bronze,2024-06-07,suresh.rao87@example.com,9288436227
+CUST1045,Ravi Verma,50,Female,Rajasthan,Jaipur,Silver,2021-06-30,ravi.verma39@example.com,
+CUST1046,Anjali Nair,21,Other,Karnataka,Mysuru,Gold,2021-03-28,anjali.nair18@example.com,9588529624
+CUST1047,Pooja Singh,44,Male,Uttar Pradesh,Agra,Platinum,2022-01-10,pooja.singh73@example.com,9989889367
+CUST1048,Suresh Nair,54,Other,Uttar Pradesh,Lucknow,Platinum,2022-07-17,suresh.nair54@example.com,9161994392
+CUST1049,Vikas Sharma,,Female,Gujarat,Ahmedabad,Bronze,2022-08-24,vikas.sharma53@example.com,9245415636
+CUST1050,Ravi Singh,42,Other,Telangana,Warangal,Platinum,2024-01-30,ravi.singh1@example.com,9420364823

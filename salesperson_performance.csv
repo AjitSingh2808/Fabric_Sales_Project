@@ -1,0 +1,51 @@
+salesperson_id,salesperson_name,region,state,year,month,sales_target,sales_achieved,achievement_pct,num_orders,avg_order_value,category_focus
+SP0001,Suresh Verma,South,Karnataka,2024,9,251710.59,177883.28,70.67,27,9882.4,Electronics
+SP0002,Rahul Verma,Central,Delhi,2024,8,193735.71,134751.38,69.55,87,752.8,Books
+SP0003,Rahul Rao,West,Rajasthan,2024,10,451885.56,596678.69,132.04,106,4059.04,Furniture
+SP0004,Amit Joshi,South,Rajasthan,2024,1,324954.38,445514.91,137.1,78,2716.55,Clothing
+SP0005,Pooja Rao,North,Delhi,2024,4,291757.68,374186.95,128.25,62,5270.24,Beauty
+SP0006,Suresh Singh,West,Rajasthan,2024,5,204624.65,196753.74,96.15,76,1237.44,Books
+SP0007,Sneha Singh,East,Telangana,2024,4,251935.91,314926.55,125.0,194,5525.03,Appliances
+SP0008,Rahul Rao,North,Delhi,2024,1,435627.4,246956.03,56.69,167,1387.39,Electronics
+SP0009,,West,Tamil Nadu,2024,1,311767.06,232973.13,74.73,78,7765.77,Books
+SP0010,Sneha Nair,North,West Bengal,2024,5,373616.65,471907.86,126.31,175,3064.34,Clothing
+SP0011,Rahul Nair,North,Gujarat,2024,4,460509.18,517178.95,112.31,160,2693.64,Clothing
+SP0012,Pooja Nair,South,Karnataka,2024,10,433860.22,368885.72,85.02,167,3323.29,
+SP0013,Vikas Joshi,Central,Karnataka,2024,8,191255.36,190821.97,99.77,172,1750.66,Clothing
+SP0014,Vikas Joshi,Central,West Bengal,2024,6,404538.6,239490.2,59.2,13,2197.16,Appliances
+SP0015,Sneha Mehta,West,Tamil Nadu,2024,9,167833.17,141426.1,84.27,170,846.86,Clothing
+SP0016,Rahul Verma,West,Punjab,2024,6,436645.35,367612.14,84.19,91,1965.84,Footwear
+SP0017,Anjali Verma,Central,Tamil Nadu,2024,5,426597.81,364161.64,85.36,84,13487.47,Books
+SP0018,Amit Gupta,West,Telangana,2024,4,201072.67,128430.93,,102,873.68,Clothing
+SP0019,Sneha Singh,West,Rajasthan,2024,,358799.94,193704.26,53.99,158,2934.91,Books
+SP0020,Pooja Rao,North,Tamil Nadu,2024,3,237986.96,124254.51,52.21,194,1365.43,Electronics
+SP0021,Priya Sharma,South,Uttar Pradesh,2024,6,359187.97,398492.26,110.94,173,,Footwear
+SP0022,Meena Mehta,North,Uttar Pradesh,2024,7,255534.31,289842.87,113.43,173,2659.11,Footwear
+SP0023,Anjali Joshi,Central,Tamil Nadu,2024,10,169011.01,186965.05,110.62,162,1731.16,Toys
+SP0024,Amit Rao,North,Maharashtra,2024,3,295856.81,185285.32,62.63,135,1506.38,Clothing
+SP0025,Sneha Gupta,West,Karnataka,2024,1,209941.17,206550.15,98.38,194,3177.69,Clothing
+SP0026,Sneha Gupta,North,Delhi,2024,1,279892.94,227754.28,81.37,167,3673.46,Electronics
+SP0027,Suresh Gupta,East,Uttar Pradesh,2024,10,315507.42,249657.32,79.13,80,5944.22,Grocery
+SP0028,Anjali Nair,West,Karnataka,2024,11,257080.3,161434.72,62.8,,819.47,Toys
+SP0029,Anjali Patel,East,Rajasthan,2024,9,259086.35,355289.19,137.13,21,,Grocery
+SP0030,Rahul Verma,East,Rajasthan,2024,4,498277.63,656962.36,131.85,189,5520.69,
+SP0031,,East,West Bengal,2024,3,337471.8,326503.91,96.75,104,7255.64,Grocery
+SP0032,Amit Patel,South,Tamil Nadu,2024,9,325316.49,341350.47,104.93,41,3160.65,Books
+SP0033,Amit Nair,East,Maharashtra,2024,5,357848.23,258849.63,72.34,85,3645.77,Clothing
+SP0034,Pooja Patel,West,Punjab,2024,9,455489.81,232691.67,51.09,160,3021.97,Electronics
+SP0035,Ravi Rao,North,Uttar Pradesh,2024,5,351428.28,334188.64,95.09,147,2088.68,Clothing
+SP0036,Ravi Nair,North,Tamil Nadu,2024,1,197791.9,263491.44,133.22,194,2509.44,Beauty
+SP0037,Priya Sharma,Central,Telangana,2024,6,422843.14,314926.19,74.48,36,1730.36,Furniture
+SP0038,Rahul Sharma,North,West Bengal,2024,1,197820.58,182902.56,92.46,40,7952.29,Appliances
+SP0039,Ravi Patel,,Delhi,2024,8,446412.89,533987.82,119.62,60,3583.81,Furniture
+SP0040,,,West Bengal,2024,4,316618.08,339524.66,107.23,25,7380.97,Clothing
+SP0041,Sneha Rao,North,West Bengal,2024,7,380338.76,317675.2,83.52,90,2887.96,Sports
+SP0042,Vikas Nair,North,Telangana,2024,2,477421.87,297195.43,62.25,40,1606.46,Footwear
+SP0043,Anjali Reddy,East,Tamil Nadu,2024,2,384462.96,527314.02,137.16,45,21092.56,Furniture
+SP0044,Ravi Singh,,Karnataka,2024,11,352119.02,380364.78,108.02,41,2971.6,Footwear
+SP0045,Ravi Joshi,East,Tamil Nadu,2024,1,253091.78,223732.53,88.4,25,2071.6,Furniture
+SP0046,Suresh Nair,East,Telangana,2024,11,497634.91,,98.93,17,6077.85,Toys
+SP0047,Pooja Nair,North,Delhi,2024,3,140053.73,152823.55,109.12,70,771.84,
+SP0048,Anjali Mehta,West,Tamil Nadu,2024,10,156840.92,212289.15,,167,4936.96,Grocery
+SP0049,Anjali Sharma,Central,Karnataka,2024,1,159084.81,180438.24,113.42,50,1491.23,Toys
+SP0050,Amit Rao,South,Gujarat,2024,12,455840.09,479697.89,105.23,,2924.99,Footwear

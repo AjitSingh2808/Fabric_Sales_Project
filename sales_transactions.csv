@@ -1,0 +1,51 @@
+transaction_id,customer_id,transaction_date,category,sub_category,quantity,unit_price,discount_pct,net_amount,payment_method,sales_channel,state,city
+TXN00001,,2024-02-17,Electronics,,4,11199.38,0.22,34942.07,Cash on Delivery,Online,Uttar Pradesh,Lucknow
+TXN00002,CUST5552,2024-08-23,Grocery,Dal,6,5155.4,0.11,27529.84,Cash on Delivery,Online,Rajasthan,Jodhpur
+TXN00003,CUST2307,2024-05-16,Furniture,Chair,7,13934.78,0.19,79010.2,Debit Card,App,Rajasthan,Jaipur
+TXN00004,CUST1916,2024-07-21,Furniture,Chair,6,20088.18,0.02,118118.5,Net Banking,Offline,Punjab,Chandigarh
+TXN00005,CUST9085,2024-08-27,Clothing,Kurta,,7684.42,0.05,14600.4,Debit Card,Offline,West Bengal,Durgapur
+TXN00006,CUST5315,2024-07-10,Appliances,Washing Machine,9,,0.26,,Debit Card,Offline,Gujarat,Vadodara
+TXN00007,CUST2290,2024-03-25,Clothing,T-Shirt,2,48900.33,0.16,82152.55,Debit Card,App,Tamil Nadu,Chennai
+TXN00008,CUST2982,2024-11-19,Furniture,,2,16937.37,0.18,27777.29,Cash on Delivery,App,Delhi,Rohini
+TXN00009,CUST7669,2024-11-30,Furniture,Chair,2,32966.19,0.11,58679.82,Net Banking,Online,West Bengal,Howrah
+TXN00010,CUST8260,2024-03-26,Appliances,Mixer,1,32624.64,,27404.7,Net Banking,App,Maharashtra,Mumbai
+TXN00011,CUST8973,2024-10-26,Grocery,Dal,5,10924.16,0.02,53528.38,UPI,Online,Uttar Pradesh,Lucknow
+TXN00012,CUST1651,2024-05-02,Footwear,Sneakers,7,32885.79,0.17,,Cash on Delivery,Online,Rajasthan,Jodhpur
+TXN00013,CUST6718,2024-11-30,Clothing,Saree,6,14285.12,0.13,74568.33,UPI,Online,Uttar Pradesh,Kanpur
+TXN00014,CUST4335,,Beauty,Eyeliner,8,12593.51,0.27,73546.1,UPI,App,Maharashtra,Mumbai
+TXN00015,CUST3426,2024-02-22,Books,Textbook,1,15447.5,0.27,11276.67,Credit Card,Online,,Pune
+TXN00016,CUST6442,2024-08-23,Books,Textbook,5,8001.93,0.21,31607.62,UPI,Offline,West Bengal,Kolkata
+TXN00017,CUST9785,2024-06-25,Sports,Cricket Bat,2,43858.07,0.08,80698.85,EMI,App,Punjab,Ludhiana
+TXN00018,CUST4228,2024-06-02,Sports,Dumbbell,2,47446.28,0.28,68322.64,Net Banking,Online,Punjab,Ludhiana
+TXN00019,CUST1006,2024-09-18,Beauty,Serum,4,21522.91,0.17,71456.06,Debit Card,Online,Rajasthan,Jodhpur
+TXN00020,CUST1400,2024-12-22,Electronics,Laptop,8,30583.13,0.23,188392.08,Net Banking,App,Telangana,Warangal
+TXN00021,CUST2988,2024-11-09,Toys,Board Game,8,33395.51,0.3,187014.86,Net Banking,Online,Punjab,Ludhiana
+TXN00022,CUST8939,2024-03-11,Furniture,Sofa,8,3920.29,0.09,28539.71,UPI,Offline,Gujarat,Surat
+TXN00023,CUST1320,2024-11-04,Footwear,Boots,8,344.51,0.11,2452.91,EMI,Offline,West Bengal,Howrah
+TXN00024,CUST7455,2024-04-18,Footwear,Slippers,1,4243.18,0.13,3691.57,,App,Telangana,Hyderabad
+TXN00025,CUST2124,2024-10-15,Electronics,Mobile,4,10008.07,0.01,39631.96,Credit Card,Online,Tamil Nadu,Chennai
+TXN00026,CUST7149,2024-12-16,Books,Textbook,2,29625.29,0.25,44437.93,Cash on Delivery,Online,Delhi,New Delhi
+TXN00027,CUST6934,2024-09-04,Toys,Board Game,7,8848.04,0.16,52026.48,Net Banking,Offline,Gujarat,Vadodara
+TXN00028,CUST9098,2024-05-21,Sports,Football,8,10645.39,0.24,64723.97,Net Banking,Offline,,Jodhpur
+TXN00029,CUST7625,2024-06-29,Furniture,Sofa,10,18482.57,0.17,153405.33,EMI,Online,Rajasthan,Jodhpur
+TXN00030,CUST9595,2024-03-05,Footwear,Sandals,2,41639.79,0.09,75784.42,UPI,Offline,Rajasthan,Jaipur
+TXN00031,CUST5136,2024-06-04,Toys,Action Figure,2,20065.34,0.02,39328.07,Net Banking,Offline,Maharashtra,Mumbai
+TXN00032,CUST1986,,Footwear,Sneakers,4,31294.48,0.08,115163.69,Net Banking,Online,Karnataka,Bengaluru
+TXN00033,CUST4241,2024-06-06,Books,Fiction,9,11279.23,0.04,97452.55,Debit Card,Offline,Gujarat,Ahmedabad
+TXN00034,CUST6280,2024-12-10,Footwear,Sandals,1,4611.78,0.29,3274.36,Cash on Delivery,Offline,Punjab,Chandigarh
+TXN00035,CUST6260,2024-05-09,Clothing,Saree,6,20611.67,0.15,105119.52,Net Banking,App,West Bengal,Durgapur
+TXN00036,CUST1845,2024-05-02,Furniture,,9,6594.11,0.09,54005.76,UPI,Online,Telangana,Hyderabad
+TXN00037,CUST5479,2024-03-10,Books,Biography,8,12224.36,0.17,81169.75,Debit Card,App,West Bengal,Kolkata
+TXN00038,CUST8316,2024-12-23,Appliances,Microwave,6,16655.38,0.23,76947.86,Net Banking,App,West Bengal,Howrah
+TXN00039,CUST1606,2024-03-14,Grocery,Flour,10,16633.14,0.03,161341.46,EMI,Offline,Telangana,Hyderabad
+TXN00040,CUST6188,2024-02-20,Toys,Remote Car,1,30892.1,,28729.65,UPI,Offline,Gujarat,Ahmedabad
+TXN00041,CUST3950,2024-08-24,Grocery,Dal,2,30494.11,0.11,54279.52,UPI,Offline,Delhi,Dwarka
+TXN00042,CUST5097,2024-05-31,Toys,Puzzle,4,49968.71,0.26,147907.38,EMI,App,Karnataka,Bengaluru
+TXN00043,CUST4770,2024-01-21,Footwear,Sandals,4,31849.06,0.19,103190.95,Credit Card,App,Tamil Nadu,Madurai
+TXN00044,CUST5465,2024-04-25,Grocery,Oil,8,48370.83,0.09,352139.64,UPI,Online,Rajasthan,Jaipur
+TXN00045,CUST7242,2024-02-02,Sports,Cricket Bat,4,23600.27,,76464.87,Net Banking,Online,Uttar Pradesh,Agra
+TXN00046,CUST9850,2024-01-17,Books,Comics,3,44276.42,0.2,106263.41,EMI,Offline,Telangana,Khammam
+TXN00047,CUST8450,2024-04-15,Clothing,Saree,10,48556.11,0.02,475849.88,,Online,Rajasthan,Jaipur
+TXN00048,CUST2801,2024-03-05,Electronics,Laptop,1,17944.2,0.24,13637.59,Cash on Delivery,App,Punjab,Ludhiana
+TXN00049,CUST9543,2024-08-15,Beauty,Moisturiser,1,3088.23,0.14,2655.88,Debit Card,App,West Bengal,Howrah
+TXN00050,CUST2624,2024-02-18,Clothing,Blazer,4,21531.99,0.27,62873.41,UPI,Online,West Bengal,Howrah

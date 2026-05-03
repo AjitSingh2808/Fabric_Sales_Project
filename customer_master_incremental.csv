@@ -1,0 +1,21 @@
+customer_id,customer_name,age,gender,state,city,customer_tier,registration_date,email,phone
+CUST1051,Priya Patel,34,Male,Delhi,Dwarka,Gold,2021-10-02,priya.patel15@example.com,9914115345
+CUST1052,Rahul Reddy,60,Other,Tamil Nadu,Coimbatore,Platinum,2022-07-23,rahul.reddy50@example.com,9613511668
+CUST1053,Amit Patel,26,Other,Maharashtra,Mumbai,Gold,2023-11-02,amit.patel94@example.com,9240290090
+CUST1054,Meena Patel,,Other,Telangana,Hyderabad,Silver,2023-10-03,meena.patel67@example.com,9852242243
+CUST1055,Ravi Nair,48,Other,Rajasthan,,Silver,2022-08-19,ravi.nair22@example.com,9627902980
+CUST1056,Anjali Gupta,21,Male,Uttar Pradesh,Lucknow,Platinum,2020-08-31,anjali.gupta96@example.com,9210212429
+CUST1057,Rahul Rao,53,Other,Maharashtra,Mumbai,Gold,2020-04-21,rahul.rao59@example.com,9924007087
+CUST1058,Meena Singh,,Female,Telangana,Hyderabad,Gold,2020-04-03,meena.singh64@example.com,9869718389
+CUST1059,Ravi Patel,34,Female,Punjab,Amritsar,Platinum,2023-07-20,ravi.patel76@example.com,9583725630
+CUST1060,Pooja Rao,26,Other,Telangana,Hyderabad,Silver,2020-12-21,pooja.rao17@example.com,9806008664
+CUST1061,Anjali Rao,42,Female,West Bengal,Durgapur,Platinum,2024-03-12,anjali.rao90@example.com,9437059145
+CUST1062,Suresh Nair,30,Male,Delhi,Rohini,Gold,2024-04-07,suresh.nair62@example.com,9816354624
+CUST1063,Suresh Gupta,45,Male,Maharashtra,Nagpur,Gold,2020-10-26,suresh.gupta89@example.com,9319044298
+CUST1064,Rahul Singh,46,Other,Karnataka,Hubli,Gold,2020-04-06,rahul.singh50@example.com,9946228305
+CUST1065,Anjali Rao,21,Female,Maharashtra,Nagpur,Gold,2023-01-24,anjali.rao26@example.com,9307766587
+CUST1066,Amit Patel,29,Other,Tamil Nadu,Madurai,Bronze,2023-12-24,amit.patel6@example.com,9446421355
+CUST1067,Pooja Gupta,49,Male,Punjab,Chandigarh,Silver,2023-01-04,pooja.gupta45@example.com,9329086910
+CUST1068,Anjali Singh,36,,Delhi,Rohini,Silver,2023-10-29,anjali.singh49@example.com,9221734439
+CUST1069,Suresh Gupta,19,Female,Uttar Pradesh,Agra,Bronze,2024-05-02,suresh.gupta1@example.com,9326324885
+CUST1070,Sneha Verma,24,Female,Delhi,Rohini,,2024-01-08,sneha.verma12@example.com,9291117627
